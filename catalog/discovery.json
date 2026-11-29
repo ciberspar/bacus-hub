@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "hub": "Bacus Hub Universe",
-  "updated_at": "2026-11-28T15:18:43.677350+00:00",
+  "updated_at": "2026-11-29T15:20:50.269421+00:00",
   "search_mode": "automatic",
   "search_queries": [
     "open source applications",
@@ -16,8 +16,8 @@
     "open source operating systems"
   ],
   "statistics": {
-    "total_projects": 385,
-    "new_projects": 68,
+    "total_projects": 457,
+    "new_projects": 72,
     "successful_requests": 20,
     "failed_requests": 10
   },
@@ -43,6 +43,18 @@
       "stars": 1,
       "default_branch": "main",
       "updated_at": "2026-11-18T13:27:02Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "2ez4gcx/gamecenter-ps2-bios",
+      "description": "Open-source, clean-room PS2 BIOS replacement for PCSX2 / LRPS2 libretro cores – no Sony code, play PS2 games without a BIOS dump",
+      "source": "github",
+      "source_url": "https://github.com/2ez4gcx/gamecenter-ps2-bios",
+      "language": "C",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T15:00:53Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -90,7 +102,7 @@
       "language": null,
       "stars": 0,
       "default_branch": "main",
-      "updated_at": "2026-11-28T10:45:39.598Z",
+      "updated_at": "2026-11-29T14:36:43.337Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -131,6 +143,18 @@
       "package_status": "not_converted"
     },
     {
+      "name": "aemon-audio/aemon",
+      "description": "Free, open-source mixing and mastering plugins for Windows (VST3): Utility, EQ, Compressor and Limiter. Accurate, measured, with a Simple mode that explains itself.",
+      "source": "github",
+      "source_url": "https://github.com/aemon-audio/aemon",
+      "language": "C++",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-24T14:10:43Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "Afzalplays/vampire-linux",
       "description": "An independent open-source Linux operating system built from upstream source code by VampireNodes. Featuring a custom Linux kernel configuration, Vampire Init, package manager, shell, desktop environment and server edition.",
       "source": "github",
@@ -148,9 +172,9 @@
       "source": "github",
       "source_url": "https://github.com/agentes-chat/agentes-chat",
       "language": "TypeScript",
-      "stars": 2092,
+      "stars": 2110,
       "default_branch": "main",
-      "updated_at": "2026-11-28T15:15:31Z",
+      "updated_at": "2026-11-29T14:59:59Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -323,6 +347,18 @@
       "package_status": "not_converted"
     },
     {
+      "name": "ap2332/CfUImium",
+      "description": "Free/Libre Open Source Software Binaries of Comfy-Org/Comfy-Desktop. NO EULA!",
+      "source": "github",
+      "source_url": "https://github.com/ap2332/CfUImium",
+      "language": "TypeScript",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T11:59:37Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "api-evangelist/aider",
       "description": "Aider — independent third-party profile of a public API surface, by API Evangelist. Aider is an open-source, terminal-based AI pair programmer that edits code directly inside a developer's local Git repository. Written in Python and distributed via PyPI under the Apache 2.0 license, Aider is a BYO-LLM tool: the user supplies API keys for hosted mod",
       "source": "github",
@@ -343,6 +379,18 @@
       "stars": 0,
       "default_branch": "main",
       "updated_at": "2026-10-31T12:54:52Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "archclientdev/soberclient",
+      "description": "Open-source Minecraft 1.21.11 Fabric utility client — base finding + DonutSMP tools, decompiled source reconstruction [GPL-3.0]",
+      "source": "github",
+      "source_url": "https://github.com/archclientdev/soberclient",
+      "language": "Java",
+      "stars": 1,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T15:19:32Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -395,6 +443,18 @@
       "package_status": "not_converted"
     },
     {
+      "name": "Arhanpg/ReverseLens",
+      "description": "An open-source, local-first reverse engineering workbench for authorized Android APK/AAB and web application analysis. It combines multi-engine decompilation, browser inspection, JavaScript recovery, native binary analysis, dependency detection, call graphs, and interactive architecture reports.",
+      "source": "github",
+      "source_url": "https://github.com/Arhanpg/ReverseLens",
+      "language": "Java",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T10:49:00Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "Arkazzae/SolOS",
       "description": "[WIP] A console operating system for small ARM boards and Web. With its own suite of emu cores. This repository is being opened part by part from source.",
       "source": "github",
@@ -403,6 +463,18 @@
       "stars": 0,
       "default_branch": "main",
       "updated_at": "2026-11-13T23:47:19Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "arn-c0de/arn-c0de",
+      "description": "arn-c0de (arn-code) — Software Developer & Open Source Creator: Systems, Web, Embedded, AI & Security Tools.",
+      "source": "github",
+      "source_url": "https://github.com/arn-c0de/arn-c0de",
+      "language": null,
+      "stars": 33,
+      "default_branch": "main",
+      "updated_at": "2026-11-28T11:03:10Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -472,9 +544,9 @@
       "source": "github",
       "source_url": "https://github.com/autonomous-ai/lampOS",
       "language": "Rust",
-      "stars": 590,
+      "stars": 593,
       "default_branch": "lamp-voice",
-      "updated_at": "2026-11-25T21:03:15Z",
+      "updated_at": "2026-11-29T01:07:24Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -487,6 +559,18 @@
       "stars": 9,
       "default_branch": "main",
       "updated_at": "2026-11-23T06:16:31Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "b32n/spindle",
+      "description": "Forever-free, open-source spreadsheet, docs & slides editing libraries for React — optimized for performance and bundle size.",
+      "source": "github",
+      "source_url": "https://github.com/b32n/spindle",
+      "language": "TypeScript",
+      "stars": 1,
+      "default_branch": "master",
+      "updated_at": "2026-11-26T09:19:58Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -511,6 +595,18 @@
       "stars": 2,
       "default_branch": "main",
       "updated_at": "2026-11-12T14:32:12Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "BajKasum/PromptPrinter",
+      "description": "Open-source developer tool for AI workflows: answer one question, get a finished prompt for any AI. Web app, CLI and MCP server, self-hostable.",
+      "source": "github",
+      "source_url": "https://github.com/BajKasum/PromptPrinter",
+      "language": "TypeScript",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T13:25:23Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -571,6 +667,18 @@
       "stars": 3,
       "default_branch": "main",
       "updated_at": "2026-11-24T18:09:58Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "boobmissi/Arabic-NLP-Tools",
+      "description": "Arabic-NLP-Tools is an open-source Python library for cleaning and preprocessing Arabic text, including normalization, noise removal, and dialect-aware text utilities. It has 45 GitHub stars, 12 forks, and roughly 800 monthly downloads on PyPI. Students and small research teams use it to prepare Arabic datasets for NLP experiments and training. ",
+      "source": "github",
+      "source_url": "https://github.com/boobmissi/Arabic-NLP-Tools",
+      "language": null,
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T15:01:30Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -647,6 +755,18 @@
       "package_status": "not_converted"
     },
     {
+      "name": "career-ops-hq/career-ops",
+      "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
+      "source": "github",
+      "source_url": "https://github.com/career-ops-hq/career-ops",
+      "language": "JavaScript",
+      "stars": 85475,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T15:19:20Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "carpaaaaa/oriel",
       "description": "Oriel: a free, open source web browser for Windows 10 and 11. An unofficial port of Search, the Mac browser by Office Commun. Tabs down the side, spaces, ads blocked, Chrome extensions.",
       "source": "github",
@@ -676,9 +796,9 @@
       "source": "github",
       "source_url": "https://github.com/cartouche-app/Cartouche",
       "language": "Swift",
-      "stars": 80,
+      "stars": 82,
       "default_branch": "main",
-      "updated_at": "2026-11-26T21:44:31Z",
+      "updated_at": "2026-11-29T13:04:32Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -851,6 +971,54 @@
       "package_status": "not_converted"
     },
     {
+      "name": "chandler.bing/ecoscan-14052249-deletion_scheduled-89598810",
+      "description": "An Open Source Virtual Tabletop for playing games with friends all over the world",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/chandler.bing/ecoscan-14052249-deletion_scheduled-89598810",
+      "language": null,
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-28T18:08:49.435Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "chandler.bing/ecoscan-14052249-deletion_scheduled-89606794",
+      "description": "An Open Source Virtual Tabletop for playing games with friends all over the world",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/chandler.bing/ecoscan-14052249-deletion_scheduled-89606794",
+      "language": null,
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-28T23:46:35.865Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "chandler.bing/ecoscan-14052249-deletion_scheduled-89613818",
+      "description": "An Open Source Virtual Tabletop for playing games with friends all over the world",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/chandler.bing/ecoscan-14052249-deletion_scheduled-89613818",
+      "language": null,
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T05:25:20.169Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "chandler.bing/ecoscan-14052249-deletion_scheduled-89622007",
+      "description": "An Open Source Virtual Tabletop for playing games with friends all over the world",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/chandler.bing/ecoscan-14052249-deletion_scheduled-89622007",
+      "language": null,
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T11:04:08.922Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "chandler.bing/ecoscan-3330423-deletion_scheduled-89442290",
       "description": "Scilab is free and open source software for numerical computation providing a powerful computing environment for engineering and scientific applications.",
       "source": "gitlab",
@@ -971,6 +1139,54 @@
       "package_status": "not_converted"
     },
     {
+      "name": "chandler.bing/ecoscan-3330423-deletion_scheduled-89600349",
+      "description": "Scilab is free and open source software for numerical computation providing a powerful computing environment for engineering and scientific applications.",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/chandler.bing/ecoscan-3330423-deletion_scheduled-89600349",
+      "language": null,
+      "stars": 0,
+      "default_branch": "minor",
+      "updated_at": "2026-11-28T19:15:05.660Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "chandler.bing/ecoscan-3330423-deletion_scheduled-89608311",
+      "description": "Scilab is free and open source software for numerical computation providing a powerful computing environment for engineering and scientific applications.",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/chandler.bing/ecoscan-3330423-deletion_scheduled-89608311",
+      "language": null,
+      "stars": 0,
+      "default_branch": "minor",
+      "updated_at": "2026-11-29T00:53:05.544Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "chandler.bing/ecoscan-3330423-deletion_scheduled-89615331",
+      "description": "Scilab is free and open source software for numerical computation providing a powerful computing environment for engineering and scientific applications.",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/chandler.bing/ecoscan-3330423-deletion_scheduled-89615331",
+      "language": null,
+      "stars": 0,
+      "default_branch": "minor",
+      "updated_at": "2026-11-29T06:31:30.332Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "chandler.bing/ecoscan-3330423-deletion_scheduled-89623519",
+      "description": "Scilab is free and open source software for numerical computation providing a powerful computing environment for engineering and scientific applications.",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/chandler.bing/ecoscan-3330423-deletion_scheduled-89623519",
+      "language": null,
+      "stars": 0,
+      "default_branch": "minor",
+      "updated_at": "2026-11-29T12:08:32.662Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "chandler.bing/ecoscan-6671359-deletion_scheduled-89385939",
       "description": "Lely core libraries | https://opensource.lely.com/canopen/",
       "source": "gitlab",
@@ -1039,6 +1255,30 @@
       "stars": 0,
       "default_branch": "master",
       "updated_at": "2026-11-28T04:28:47.963Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "chandler.bing/ecoscan-6671359-deletion_scheduled-89603621",
+      "description": "Lely core libraries | https://opensource.lely.com/canopen/",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/chandler.bing/ecoscan-6671359-deletion_scheduled-89603621",
+      "language": null,
+      "stars": 0,
+      "default_branch": "master",
+      "updated_at": "2026-11-28T21:22:21.383Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "chandler.bing/ecoscan-6671359-deletion_scheduled-89610608",
+      "description": "Lely core libraries | https://opensource.lely.com/canopen/",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/chandler.bing/ecoscan-6671359-deletion_scheduled-89610608",
+      "language": null,
+      "stars": 0,
+      "default_branch": "master",
+      "updated_at": "2026-11-29T02:59:32.404Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -1175,6 +1415,30 @@
       "package_status": "not_converted"
     },
     {
+      "name": "chandler.bing/ecoscan-73442-deletion_scheduled-89607281",
+      "description": "The open source, cross platform level editor for idtech games (GtkRadiant fork) - [netradiant.gitlab.io](https://netradiant.gitlab.io)",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/chandler.bing/ecoscan-73442-deletion_scheduled-89607281",
+      "language": null,
+      "stars": 0,
+      "default_branch": "master",
+      "updated_at": "2026-11-29T00:07:42.258Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "chandler.bing/ecoscan-73442-deletion_scheduled-89614346",
+      "description": "The open source, cross platform level editor for idtech games (GtkRadiant fork) - [netradiant.gitlab.io](https://netradiant.gitlab.io)",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/chandler.bing/ecoscan-73442-deletion_scheduled-89614346",
+      "language": null,
+      "stars": 0,
+      "default_branch": "master",
+      "updated_at": "2026-11-29T05:47:37.928Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "Christian-Gennari/carrel",
       "description": "Carrel OS: your computer, just for writing. A free, open-source operating system that turns an ordinary laptop into a calm, dedicated writing environment.",
       "source": "github",
@@ -1264,9 +1528,9 @@
       "source": "github",
       "source_url": "https://github.com/coollabsio/coolify",
       "language": "PHP",
-      "stars": 67073,
+      "stars": 67256,
       "default_branch": "main",
-      "updated_at": "2026-11-28T15:16:00Z",
+      "updated_at": "2026-11-29T15:16:19Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -1336,9 +1600,9 @@
       "source": "github",
       "source_url": "https://github.com/dante0747/gamebeeper.gg",
       "language": "HTML",
-      "stars": 6,
+      "stars": 7,
       "default_branch": "main",
-      "updated_at": "2026-11-17T23:10:54Z",
+      "updated_at": "2026-11-29T00:13:01Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -1348,9 +1612,9 @@
       "source": "github",
       "source_url": "https://github.com/DarkLian/WinScreen",
       "language": "C#",
-      "stars": 14,
+      "stars": 15,
       "default_branch": "main",
-      "updated_at": "2026-11-27T16:28:44Z",
+      "updated_at": "2026-11-29T12:22:13Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -1379,6 +1643,18 @@
       "package_status": "not_converted"
     },
     {
+      "name": "deepzy1/ai-app-atlas",
+      "description": "Discover open-source AI applications, explore SaaS business ideas, find reusable AI project foundations, and connect with developers to turn ideas into real products.",
+      "source": "github",
+      "source_url": "https://github.com/deepzy1/ai-app-atlas",
+      "language": "HTML",
+      "stars": 1,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T15:09:37Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "DenisHumen/kinolune",
       "description": "Open-source media player for every platform: smart library, music, Twitch, local sync, NAS distro (WIP)",
       "source": "github",
@@ -1399,6 +1675,18 @@
       "stars": 0,
       "default_branch": "main",
       "updated_at": "2026-11-25T16:43:17Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "devplayvas/playvas-clear",
+      "description": "Free and open-source disk usage analyzer and cleanup utility for Windows",
+      "source": "github",
+      "source_url": "https://github.com/devplayvas/playvas-clear",
+      "language": "Rust",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-28T15:33:47Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -1547,6 +1835,42 @@
       "package_status": "not_converted"
     },
     {
+      "name": "dulaiduwang003/Pavise-Game",
+      "description": "Open-source Windows game resource manager. Suppresses background processes, gives games exclusive CPU cores, steers device interrupts off game cores, applies per-game GPU driver, memory and power policies, and restores every change after play. No injection, no telemetry. GPL-3.0.",
+      "source": "github",
+      "source_url": "https://github.com/dulaiduwang003/Pavise-Game",
+      "language": "C#",
+      "stars": 2759,
+      "default_branch": "pavise3x",
+      "updated_at": "2026-11-29T15:08:19Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "duranserkan/DRN-Project",
+      "description": "Distributed Reliable .Net project aims to provide somewhat opinionated design and out of the box solutions to enterprise application development. Expected result is spending less time on wiring while getting better maintainability and observability. The project benefits from the best practices, open source solutions and production experience. ",
+      "source": "github",
+      "source_url": "https://github.com/duranserkan/DRN-Project",
+      "language": "C#",
+      "stars": 21,
+      "default_branch": "master",
+      "updated_at": "2026-11-11T19:26:29Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "edisonmliranzo/openagents",
+      "description": "🤖 Open-source multi-agent AI platform. Self-host powerful AI agents that browse the web, write code, and automate complex workflows. Multi-LLM. Enterprise-ready.",
+      "source": "github",
+      "source_url": "https://github.com/edisonmliranzo/openagents",
+      "language": "TypeScript",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-12T14:42:11Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "efolusi/meridian",
       "description": "Open-source web design system for browsers. Accessible React components and design tokens. Used by Efolusi for product websites.",
       "source": "github",
@@ -1667,6 +1991,18 @@
       "package_status": "not_converted"
     },
     {
+      "name": "exploit.engineer/vector-os-web",
+      "description": "Vector OS is an open-source developer organization focused on innovation, cybersecurity, Linux, system engineering, and collaborative open-source projects. We build tools, platforms, and infrastructure for developers, hackers, and future builders.",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/exploit.engineer/vector-os-web",
+      "language": null,
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-28T20:40:20.342Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "exponential-im/exponential",
       "description": "The open-source operating system for startups run by people and AI agents: goals, projects, meetings and decisions. AGPL-3.0.",
       "source": "github",
@@ -1751,6 +2087,30 @@
       "package_status": "not_converted"
     },
     {
+      "name": "FrappaF/Specsplice",
+      "description": "Open-source desktop IDE for designing software visually and reviewing AI-generated code against acceptance cases.",
+      "source": "github",
+      "source_url": "https://github.com/FrappaF/Specsplice",
+      "language": "TypeScript",
+      "stars": 1,
+      "default_branch": "main",
+      "updated_at": "2026-11-21T16:03:03Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "gabichuuuuu/Platter-DJ",
+      "description": "Professional open-source DJ application written in Rust",
+      "source": "github",
+      "source_url": "https://github.com/gabichuuuuu/Platter-DJ",
+      "language": "Rust",
+      "stars": 1,
+      "default_branch": "main",
+      "updated_at": "2026-11-21T19:16:49Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "GerardoFC8/GerardoFC8",
       "description": "Full Stack Developer · Laravel + Next.js · open source tooling when there's a gap",
       "source": "github",
@@ -1830,7 +2190,7 @@
       "language": "Rust",
       "stars": 0,
       "default_branch": "main",
-      "updated_at": "2026-11-25T02:06:25Z",
+      "updated_at": "2026-11-29T05:35:49Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -1915,6 +2275,18 @@
       "stars": 13773,
       "default_branch": "master",
       "updated_at": "2026-11-25T16:46:10Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "Hidotu-Labs/AvoryOS",
+      "description": "64 bit Open source Hobby Operating system https://discord.gg/2kdRMbjTfu",
+      "source": "github",
+      "source_url": "https://github.com/Hidotu-Labs/AvoryOS",
+      "language": "C",
+      "stars": 71,
+      "default_branch": "Rewrite",
+      "updated_at": "2026-11-29T08:39:47Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -2063,6 +2435,18 @@
       "package_status": "not_converted"
     },
     {
+      "name": "irshadalijan/codeguard-ai",
+      "description": "An open-source, context-aware AI application security toolkit powered by a specialized Gemma 4 model, post-trained using White Circle Halo for TypeScript and NestJS vulnerability detection.",
+      "source": "github",
+      "source_url": "https://github.com/irshadalijan/codeguard-ai",
+      "language": "Python",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-26T17:07:30Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "ishmaelaqsar/toddler_talk_aac",
       "description": "An offline-first, open-source AAC application for Android and iOS built with Flutter. Features evidence-based core vocabulary, text-to-speech, and customizable photo cards to assist non-verbal communication.",
       "source": "github",
@@ -2155,6 +2539,18 @@
       "stars": 0,
       "default_branch": "main",
       "updated_at": "2026-11-21T17:07:58Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "JayanshJ/decanter",
+      "description": "Run Windows programs and games on your Mac. A free, open-source Wine bottle manager in SwiftUI with a DXMT gaming engine.",
+      "source": "github",
+      "source_url": "https://github.com/JayanshJ/decanter",
+      "language": "Swift",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T13:52:16Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -2332,9 +2728,45 @@
       "source": "github",
       "source_url": "https://github.com/kortix-ai/CompanyOS",
       "language": "TypeScript",
-      "stars": 20813,
+      "stars": 20825,
       "default_branch": "dev",
-      "updated_at": "2026-11-28T14:58:58Z",
+      "updated_at": "2026-11-29T11:44:37Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "kostan188/ProjectOS",
+      "description": "Open-source toolkit for Android TV devices. Utilities, customization, debloating, and tools to make budget projectors and TV boxes more useful.",
+      "source": "github",
+      "source_url": "https://github.com/kostan188/ProjectOS",
+      "language": null,
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-28T06:11:46Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "krabblab/krabb",
+      "description": "Self-hostable, open-source agent operating system.",
+      "source": "github",
+      "source_url": "https://github.com/krabblab/krabb",
+      "language": "Rust",
+      "stars": 1,
+      "default_branch": "main",
+      "updated_at": "2026-11-21T21:06:07Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "krishna3163/OmniShizuku",
+      "description": "An open-source Android utility for Shizuku, ADB, and Dhizuku workflows, with tools for Android phones, Android TV, and Wear OS.",
+      "source": "github",
+      "source_url": "https://github.com/krishna3163/OmniShizuku",
+      "language": "Kotlin",
+      "stars": 57,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T14:03:22Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -2387,6 +2819,18 @@
       "package_status": "not_converted"
     },
     {
+      "name": "LoopGolem/loopenvironment",
+      "description": "An open-source, Linux-based operating system designed for AI agents, with native semantic desktop control and optional human interaction.",
+      "source": "github",
+      "source_url": "https://github.com/LoopGolem/loopenvironment",
+      "language": "Python",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-16T04:29:59Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "lourencosv/roBrowser",
       "description": "roBrowser is a free and open-source implementation of the Ragnarok Online MMORPG for web browsers written from scratch using the latest web standards (WebGL, HTML5, File API, Javascript, Threads, ...).",
       "source": "gitlab",
@@ -2419,6 +2863,18 @@
       "stars": 4,
       "default_branch": "main",
       "updated_at": "2026-11-24T07:56:56Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "M3NGSZE/Music-App",
+      "description": "A cross-platform music player built with React, TypeScript, Capacitor bright between Native Code Java and Swift, focused on local music playback, library management, playlists, and more. Developed as a personal learning and open-source project.",
+      "source": "github",
+      "source_url": "https://github.com/M3NGSZE/Music-App",
+      "language": "TypeScript",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-24T16:12:45Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -2555,6 +3011,30 @@
       "package_status": "not_converted"
     },
     {
+      "name": "maybepratikk/paper-mirror",
+      "description": "See the frame you're designing in Paper as a live web page in your browser. npx pmirror. Free, open source, not affiliated with Paper.",
+      "source": "github",
+      "source_url": "https://github.com/maybepratikk/paper-mirror",
+      "language": "JavaScript",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T14:43:31Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "Micropue/micropue-tools-service",
+      "description": "MICROPUE’s Open-Source Tool and Service Library",
+      "source": "github",
+      "source_url": "https://github.com/Micropue/micropue-tools-service",
+      "language": "Vue",
+      "stars": 1,
+      "default_branch": "main",
+      "updated_at": "2026-11-05T06:17:14Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "miralante/routime",
       "description": "A free, open-source web app of occupational therapy activities for people with intellectual disabilities — multilingual, browser-based, privacy-first, and usable autonomously.",
       "source": "github",
@@ -2615,6 +3095,30 @@
       "package_status": "not_converted"
     },
     {
+      "name": "modootoday/homebrew-tap",
+      "description": "Official Homebrew tap for modootoday open-source developer tools (arks, specfold, and more)",
+      "source": "github",
+      "source_url": "https://github.com/modootoday/homebrew-tap",
+      "language": "Python",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T13:02:58Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "modootoday/scoop-bucket",
+      "description": "Official Scoop bucket for modootoday open-source developer tools on Windows (arks, specfold, and more)",
+      "source": "github",
+      "source_url": "https://github.com/modootoday/scoop-bucket",
+      "language": "Python",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T12:32:06Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "mohammedbenlamine5/best-fake-usdt-sender-2026",
       "description": "\nCrypto Flash Software is a comprehensive, open-source collection of utilities designed for executing rapid and secure BTC (Tether) operations on all networks.\n\n<a href=\"http://wa.me//+447311130527\"> • WhatsApp Admin: Click/ Message Now!!</a>",
       "source": "gitlab",
@@ -2623,6 +3127,30 @@
       "stars": 0,
       "default_branch": "master",
       "updated_at": "2026-04-11T19:57:39.240Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "MotionStudioTr/MoDPI",
+      "description": "The only open-source application that enables DPI bypassing and an uncensored internet experience",
+      "source": "github",
+      "source_url": "https://github.com/MotionStudioTr/MoDPI",
+      "language": "CSS",
+      "stars": 2,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T15:17:31Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "mr-medo-maker/yaqeen-library",
+      "description": "مكتبة اليقين: كتب مفتوحة في نقد الإلحاد وإثبات الإسلام، مع خطط قراءة وفهرس شبهات وترجمات ومحتوى للأطفال، يبنيه المجتمع ومتاح للجميع Yaqeen Library: open-source Islamic apologetics library with reading plans, a doubts index, translations, and kids & social content, built by the community.",
+      "source": "github",
+      "source_url": "https://github.com/mr-medo-maker/yaqeen-library",
+      "language": "Astro",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T15:03:25Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -2783,6 +3311,18 @@
       "package_status": "not_converted"
     },
     {
+      "name": "ondreu/vebla-maps",
+      "description": "An open-source place browser with on-demand Google data — a web counterpart of Vela Maps, no API key required",
+      "source": "github",
+      "source_url": "https://github.com/ondreu/vebla-maps",
+      "language": "JavaScript",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T14:41:39Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "onmax/comark-ui",
       "description": "Comark UI is a free, open source library built on Comark, with 40+ blocks for docs, reviews, and agent reports.",
       "source": "github",
@@ -2891,6 +3431,18 @@
       "package_status": "not_converted"
     },
     {
+      "name": "opentail-net/OpenTail.Stingray",
+      "description": "Local AI, native to .NET. Run language models, vision, speech, and generative AI directly in your C# applications. No Python. No external inference server. CPU or GPU. Open source, built for NativeAOT.",
+      "source": "github",
+      "source_url": "https://github.com/opentail-net/OpenTail.Stingray",
+      "language": "C#",
+      "stars": 2,
+      "default_branch": "main",
+      "updated_at": "2026-11-10T06:25:24Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "openupstream/openupstream",
       "description": "Open source cloud infrastructure, hosted in Germany. Postgres, object storage and containers with utility pricing.",
       "source": "github",
@@ -2946,7 +3498,7 @@
       "language": null,
       "stars": 0,
       "default_branch": "master",
-      "updated_at": "2026-11-27T11:49:14.220Z",
+      "updated_at": "2026-11-29T14:14:21.645Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -2992,9 +3544,9 @@
       "source": "github",
       "source_url": "https://github.com/Parcha-ai/agentrun",
       "language": "JavaScript",
-      "stars": 1278,
+      "stars": 1279,
       "default_branch": "main",
-      "updated_at": "2026-11-28T11:11:37Z",
+      "updated_at": "2026-11-29T07:53:20Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -3007,6 +3559,18 @@
       "stars": 46035,
       "default_branch": "main",
       "updated_at": "2026-11-27T14:55:19Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "PhantomLeon2/roblox-luau-utilities",
+      "description": "Reusable open-source Luau modules and core game utilities for Roblox development.",
+      "source": "github",
+      "source_url": "https://github.com/PhantomLeon2/roblox-luau-utilities",
+      "language": "Python",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T15:07:37Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -3051,10 +3615,10 @@
       "description": "Open-source Tavily alternative for AI agents. Provides real-time search extraction, parallel page scraping, multi-query deep research, and AI answers, bundled with developer portal & admin tools.",
       "source": "github",
       "source_url": "https://github.com/pritpatel2412/SearchMind-API",
-      "language": "JavaScript",
+      "language": "Python",
       "stars": 4,
       "default_branch": "main",
-      "updated_at": "2026-10-28T17:19:55Z",
+      "updated_at": "2026-11-29T03:14:01Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -3115,6 +3679,18 @@
       "stars": 93,
       "default_branch": "main",
       "updated_at": "2026-11-24T20:00:05Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "PureDarwin/PureDarwin",
+      "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
+      "source": "github",
+      "source_url": "https://github.com/PureDarwin/PureDarwin",
+      "language": "C",
+      "stars": 2953,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T14:25:38Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -3359,6 +3935,42 @@
       "package_status": "not_converted"
     },
     {
+      "name": "rachel.green.r/ecoscan-6671359-deletion_scheduled-89594898",
+      "description": "Lely core libraries | https://opensource.lely.com/canopen/",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/rachel.green.r/ecoscan-6671359-deletion_scheduled-89594898",
+      "language": null,
+      "stars": 0,
+      "default_branch": "master",
+      "updated_at": "2026-11-28T15:45:06.760Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "rachel.green.r/ecoscan-6671359-deletion_scheduled-89618444",
+      "description": "Lely core libraries | https://opensource.lely.com/canopen/",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/rachel.green.r/ecoscan-6671359-deletion_scheduled-89618444",
+      "language": null,
+      "stars": 0,
+      "default_branch": "master",
+      "updated_at": "2026-11-29T08:39:14.468Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "rachel.green.r/ecoscan-6671359-deletion_scheduled-89627003",
+      "description": "Lely core libraries | https://opensource.lely.com/canopen/",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/rachel.green.r/ecoscan-6671359-deletion_scheduled-89627003",
+      "language": null,
+      "stars": 0,
+      "default_branch": "master",
+      "updated_at": "2026-11-29T14:17:47.225Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "rachel.green.r/ecoscan-73442-deletion_scheduled-89475993",
       "description": "The open source, cross platform level editor for idtech games (GtkRadiant fork) - [netradiant.gitlab.io](https://netradiant.gitlab.io)",
       "source": "gitlab",
@@ -3431,14 +4043,38 @@
       "package_status": "not_converted"
     },
     {
+      "name": "rachel.green.r/ecoscan-73442-deletion_scheduled-89599268",
+      "description": "The open source, cross platform level editor for idtech games (GtkRadiant fork) - [netradiant.gitlab.io](https://netradiant.gitlab.io)",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/rachel.green.r/ecoscan-73442-deletion_scheduled-89599268",
+      "language": null,
+      "stars": 0,
+      "default_branch": "master",
+      "updated_at": "2026-11-28T18:29:07.443Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "rachel.green.r/ecoscan-73442-deletion_scheduled-89622521",
+      "description": "The open source, cross platform level editor for idtech games (GtkRadiant fork) - [netradiant.gitlab.io](https://netradiant.gitlab.io)",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/rachel.green.r/ecoscan-73442-deletion_scheduled-89622521",
+      "language": null,
+      "stars": 0,
+      "default_branch": "master",
+      "updated_at": "2026-11-29T11:27:53.644Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "RamazanKara/Rubylight",
       "description": "Free, open-source game-streaming host for Windows PCs with AMD Radeon or NVIDIA graphics. Play your PC games on your TV, phone, handheld, laptop or in a web browser: low latency, HDR, a virtual display sized for each device, per-game settings, couch co-op and USB forwarding. Works with Moonlight, Artemis and Nightjar.",
       "source": "github",
       "source_url": "https://github.com/RamazanKara/Rubylight",
       "language": "Rust",
-      "stars": 290,
+      "stars": 303,
       "default_branch": "main",
-      "updated_at": "2026-11-28T13:40:14Z",
+      "updated_at": "2026-11-29T15:12:46Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -3779,6 +4415,18 @@
       "package_status": "not_converted"
     },
     {
+      "name": "saluzi/mcl-web-client",
+      "description": "MCL-Web-Client is an open-source CAD workbench that runs in the browser. Precise B-Rep geometry, NURBS surface modeling, parametric models and constraint-based sketching are unified in a single geometry tree, so parts can be modeled, edited and exported without installing desktop software.",
+      "source": "github",
+      "source_url": "https://github.com/saluzi/mcl-web-client",
+      "language": "TypeScript",
+      "stars": 1,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T15:15:10Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "salvadordf/CEF4Delphi",
       "description": "CEF4Delphi is an open source project to embed Chromium-based browsers in applications made with Delphi or Lazarus/FPC.",
       "source": "gitlab",
@@ -3791,6 +4439,18 @@
       "package_status": "not_converted"
     },
     {
+      "name": "SamKuler/OpenObjectAudio",
+      "description": "Open-source object audio decoding and rendering library with a versioned C API.",
+      "source": "github",
+      "source_url": "https://github.com/SamKuler/OpenObjectAudio",
+      "language": "C++",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T14:47:31Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "samuelviviani/erebor",
       "description": "Erebor simplifies cryptocurrency mining by removing the complexity of hardware configuration, coin selection and profit calculation. It automatically finds the best mining opportunities, tracks real earnings after electricity costs and gives users full control through a secure, open-source and cross-platform application.",
       "source": "github",
@@ -3799,6 +4459,18 @@
       "stars": 1,
       "default_branch": "main",
       "updated_at": "2026-11-28T13:49:53Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "sandeepannandi/Nativelet",
+      "description": "Open-source React Native components library for Expo: gesture and physics driven interactions built with Reanimated and Skia.",
+      "source": "github",
+      "source_url": "https://github.com/sandeepannandi/Nativelet",
+      "language": "TypeScript",
+      "stars": 18,
+      "default_branch": "main",
+      "updated_at": "2026-11-05T14:46:37Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -3967,6 +4639,78 @@
       "stars": 0,
       "default_branch": "main",
       "updated_at": "2026-11-22T07:55:00Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "skazka-group1/skazka-auth",
+      "description": "Java- и Android-библиотеки для входа в приложение и работы с сессиями Steam. / Java and Android libraries for app sign-in and Steam sessions. https://skazkanet.duckdns.org/open-source/projects/skazka-auth/",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/skazka-group1/skazka-auth",
+      "language": null,
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-28T19:56:15.529Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "skazka-group1/skazka-data",
+      "description": "Библиотеки Java и Android для локального хранения, зашифрованных резервных копий и принятия решений при синхронизации. / Java and Android libraries for local storage, encrypted backups, and sync decisions. https://skazkanet.duckdns.org/open-source/projects/skazka-data/",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/skazka-group1/skazka-data",
+      "language": null,
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-28T19:56:40.802Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "skazka-group1/skazka-maven",
+      "description": "Публичный Maven-каталог библиотек Skazka для Java и Android: 33 компонента и 166 опубликованных версий. / The public Maven catalog of Skazka Java and Android libraries: 33 components and 166 published versions. https://skazkanet.duckdns.org/open-source/projects/skazka-maven/",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/skazka-group1/skazka-maven",
+      "language": null,
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-28T19:57:12.852Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "skazka-group1/skazka-media",
+      "description": "Java-библиотеки для текста, изображений и метаданных медиа; HTTP-шлюз для выдачи обработанных изображений. / Java libraries for text, images, and media metadata, plus an HTTP gateway for processed images. https://skazkanet.duckdns.org/open-source/projects/skazka-media/",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/skazka-group1/skazka-media",
+      "language": null,
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-28T19:57:17.378Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "skazka-group1/skazka-update",
+      "description": "Библиотеки проверки обновлений Android-приложений: от манифеста выпуска до системного установщика APK. / Android app update libraries covering release metadata, APK verification, and handoff to the system installer. https://skazkanet.duckdns.org/open-source/projects/skazka-update/",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/skazka-group1/skazka-update",
+      "language": null,
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-28T19:58:41.815Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "SkyNecromancerDuct98/windows-audio-control",
+      "description": "Control Windows audio like a pro. Per-application volume mixer, customizable sound profiles, global hotkeys. Open source.",
+      "source": "github",
+      "source_url": "https://github.com/SkyNecromancerDuct98/windows-audio-control",
+      "language": null,
+      "stars": 1,
+      "default_branch": "main",
+      "updated_at": "2026-11-12T12:12:24Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -4156,9 +4900,9 @@
       "source": "github",
       "source_url": "https://github.com/tangency-labs/solidcraft",
       "language": "Rust",
-      "stars": 18884,
+      "stars": 19085,
       "default_branch": "main",
-      "updated_at": "2026-11-28T15:16:49Z",
+      "updated_at": "2026-11-29T15:08:27Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -4175,6 +4919,18 @@
       "package_status": "not_converted"
     },
     {
+      "name": "tensorpass/aiconnect",
+      "description": "AI Connect is the open source SDK of TensorPass for websites. Add an AI chat, a search bar that answers or an AI mode that runs on each visitor's own ChatGPT, Claude, Gemini or OpenRouter account through the AI Wallet browser extension. It works with React, Web Components, MCP tools and the OpenAI, Anthropic and Vercel AI SDKs.",
+      "source": "github",
+      "source_url": "https://github.com/tensorpass/aiconnect",
+      "language": "TypeScript",
+      "stars": 50,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T05:01:47Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "Terkea/rematch",
       "description": "Rematch, chess improver. Chess, taught the way you learn: a patient coach that learns your patterns from your chess.com games, re-evaluates them after every game and points you at the one thing that will take you higher. Free and open source.",
       "source": "github",
@@ -4182,7 +4938,19 @@
       "language": "Rust",
       "stars": 0,
       "default_branch": "main",
-      "updated_at": "2026-11-24T03:37:21Z",
+      "updated_at": "2026-11-28T16:21:19Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "thisisforlearn/pureclaw",
+      "description": "this is a ches engine made in pure c++ and also Special thanks to the open-source community and the creators behind the tools that made this project possible: GNU/Linux, BSD, VS Code, OpenCode, Blender, Firefox, Brave, and Librewolf. Thank you for empowering developers and creators everywhere. ",
+      "source": "gitlab",
+      "source_url": "https://gitlab.com/thisisforlearn/pureclaw",
+      "language": null,
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T12:41:25.196Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -4195,6 +4963,18 @@
       "stars": 100,
       "default_branch": "main",
       "updated_at": "2026-11-27T11:15:13Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "timteichmann/tidemend",
+      "description": "Restore a forgotten harbor town through cozy pixel-art puzzle games. Open source, no pay-to-win.",
+      "source": "github",
+      "source_url": "https://github.com/timteichmann/tidemend",
+      "language": "TypeScript",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-28T16:15:51Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -4247,6 +5027,18 @@
       "package_status": "not_converted"
     },
     {
+      "name": "tvgenechten/open-playroom",
+      "description": "Open-source games app without ads, tracking or internet. Flutter, Android & iOS.",
+      "source": "github",
+      "source_url": "https://github.com/tvgenechten/open-playroom",
+      "language": "Dart",
+      "stars": 0,
+      "default_branch": "develop",
+      "updated_at": "2026-11-19T13:11:11Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "Two-Play/openRAGE",
       "description": "OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)",
       "source": "github",
@@ -4279,6 +5071,18 @@
       "stars": 0,
       "default_branch": "main",
       "updated_at": "2026-11-27T22:23:33.039Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "uint82/padhet",
+      "description": "Open source cross-platform archiver and Rust library with the .pdh format",
+      "source": "github",
+      "source_url": "https://github.com/uint82/padhet",
+      "language": "Rust",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-28T16:20:30Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -4319,6 +5123,18 @@
       "package_status": "not_converted"
     },
     {
+      "name": "vidhyav656/blackfridaydeals",
+      "description": "🔥 The ultimate open-source collection of Black Friday & Cyber Monday deals. Software, SaaS, AI tools, developer tools, hosting, electronics, courses and more. Community-powered and automatically updated.",
+      "source": "github",
+      "source_url": "https://github.com/vidhyav656/blackfridaydeals",
+      "language": "JavaScript",
+      "stars": 1,
+      "default_branch": "main",
+      "updated_at": "2026-11-29T14:20:08Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
       "name": "vincent.couvert/scilab",
       "description": "Scilab is free and open source software for numerical computation providing a powerful computing environment for engineering and scientific applications.",
       "source": "gitlab",
@@ -4339,6 +5155,18 @@
       "stars": 0,
       "default_branch": "main",
       "updated_at": "2026-11-27T16:14:22Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "Viprasol-Tech/Viprasol-Tech",
+      "description": "Profile README: open-source trading bots, AI agents and developer tooling — by Viprasol Tech.",
+      "source": "github",
+      "source_url": "https://github.com/Viprasol-Tech/Viprasol-Tech",
+      "language": null,
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-13T18:09:28Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -4408,9 +5236,9 @@
       "source": "github",
       "source_url": "https://github.com/WhiteTowerAI/ohmygame",
       "language": "TypeScript",
-      "stars": 3868,
+      "stars": 3900,
       "default_branch": "main",
-      "updated_at": "2026-11-28T14:21:38Z",
+      "updated_at": "2026-11-29T15:15:25Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -4444,9 +5272,9 @@
       "source": "github",
       "source_url": "https://github.com/witchesofthehill/manabrew",
       "language": "Rust",
-      "stars": 117,
+      "stars": 116,
       "default_branch": "main",
-      "updated_at": "2026-11-24T17:12:05Z",
+      "updated_at": "2026-11-29T15:13:20Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -4459,6 +5287,18 @@
       "stars": 0,
       "default_branch": "main",
       "updated_at": "2026-10-02T19:13:33Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "www-zaq-ai/zaq",
+      "description": "Connect your people, tools and data with your custom AI agents. ZAQ is an open source collaborative and sovereign agentic operating system ",
+      "source": "github",
+      "source_url": "https://github.com/www-zaq-ai/zaq",
+      "language": "Elixir",
+      "stars": 84,
+      "default_branch": "main",
+      "updated_at": "2026-11-12T11:50:25Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
@@ -4531,6 +5371,30 @@
       "stars": 2,
       "default_branch": "main",
       "updated_at": "2026-11-27T15:36:43Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "yanyan2015/defect-resolution",
+      "description": "Identify the specific version or commit in which a bug in an open-source software package was resolved. Support extends to a wide range of mainstream Linux distributions—including CentOS, Ubuntu, openEuler, AnolisOS, UOS, and KylinOS—covering both desktop and server environments.",
+      "source": "github",
+      "source_url": "https://github.com/yanyan2015/defect-resolution",
+      "language": "Shell",
+      "stars": 1,
+      "default_branch": "main",
+      "updated_at": "2026-11-20T07:28:48Z",
+      "security_status": "unreviewed",
+      "package_status": "not_converted"
+    },
+    {
+      "name": "yaromeh13/Hamrahang",
+      "description": "Open-source music streaming app for web browsers, modern & legacy smart TVs (Samsung, LG, Sony), Android, and Android TV.",
+      "source": "github",
+      "source_url": "https://github.com/yaromeh13/Hamrahang",
+      "language": "PHP",
+      "stars": 0,
+      "default_branch": "main",
+      "updated_at": "2026-11-16T19:39:36Z",
       "security_status": "unreviewed",
       "package_status": "not_converted"
     },
